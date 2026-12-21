@@ -4,6 +4,16 @@ ITと最新テクノロジーの比較まとめです。
 
 ## 💻 IT・ガジェット最新記事
 
+* [2026-12-21： 眠っていたEcho Show 5を再生！中身をLinux化し](articles/IT_2026-12-21_眠っていたEcho Show 5を再生！中身をLinux化し.md)
+* [2026-12-21： 無料でオープンソースの視覚的UI設計ツール「Onlook」、](articles/IT_2026-12-21_無料でオープンソースの視覚的UI設計ツール「Onlook」、.md)
+* [2026-12-21： 出版社系WebメディアのPVが5年でほぼ半減し文藝春秋PLU](articles/IT_2026-12-21_出版社系WebメディアのPVが5年でほぼ半減し文藝春秋PLU.md)
+* [2026-12-21： 【特集】 難局の折りたたみスマホ、iPhone Duo参入で](articles/IT_2026-12-21_【特集】 難局の折りたたみスマホ、iPhone Duo参入で.md)
+* [2026-12-21： 「State of Java Script 2026」発表。](articles/IT_2026-12-21_「State of Java Script 2026」発表。.md)
+* [2026-12-21： Meta、AIエージェント「Muse」との会話を広告に活用へ](articles/IT_2026-12-21_Meta、AIエージェント「Muse」との会話を広告に活用へ.md)
+* [2026-12-21： How to detect and defend again](articles/IT_2026-12-21_How to detect and defend again.md)
+* [2026-12-21： Authorization Bearer を書くのをやめて、](articles/IT_2026-12-21_Authorization Bearer を書くのをやめて、.md)
+* [2026-12-21： Anthropic が発表した新言語 Rattle が気にな](articles/IT_2026-12-21_Anthropic が発表した新言語 Rattle が気にな.md)
+* [2026-12-21： 2026 年に読んでよかった本](articles/IT_2026-12-21_2026 年に読んでよかった本.md)
 * [2026-12-20： 神託を検算する — LLM が信頼の root を作る時代の](articles/IT_2026-12-20_神託を検算する — LLM が信頼の root を作る時代の.md)
 * [2026-12-20： 知識差で価値を出す仕事がAIにとって代わられ、経験や人間関係](articles/IT_2026-12-20_知識差で価値を出す仕事がAIにとって代わられ、経験や人間関係.md)
 * [2026-12-20： 「史上最大のコンピューター基盤の刷新」が始まった　Anthr](articles/IT_2026-12-20_「史上最大のコンピューター基盤の刷新」が始まった　Anthr.md)
