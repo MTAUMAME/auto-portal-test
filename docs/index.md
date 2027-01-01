@@ -4,6 +4,16 @@ ITと最新テクノロジーの比較まとめです。
 
 ## 💻 IT・ガジェット最新記事
 
+* [2027-01-01： 米NSAなど5機関、AIで弱体化した現行暗号を名指し公表。あ](articles/IT_2027-01-01_米NSAなど5機関、AIで弱体化した現行暗号を名指し公表。あ.md)
+* [2027-01-01： もっとも効果的な、AI臭のする文章の脱臭スキル](articles/IT_2027-01-01_もっとも効果的な、AI臭のする文章の脱臭スキル.md)
+* [2027-01-01： 「手を動かすこと」自体に価値があった時代の終わり｜Keiic](articles/IT_2027-01-01_「手を動かすこと」自体に価値があった時代の終わり｜Keiic.md)
+* [2027-01-01： GitHub - potetobrainmaxxing st](articles/IT_2027-01-01_GitHub - potetobrainmaxxing st.md)
+* [2027-01-01： GitHub - OWASPcve-lite-cli Fas](articles/IT_2027-01-01_GitHub - OWASPcve-lite-cli Fas.md)
+* [2027-01-01： GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう  ](articles/IT_2027-01-01_GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう  .md)
+* [2027-01-01： Claudeやめた - まいの雑記帳](articles/IT_2027-01-01_Claudeやめた - まいの雑記帳.md)
+* [2027-01-01： Apple Silicon M1～M6上でLinuxWind](articles/IT_2027-01-01_Apple Silicon M1～M6上でLinuxWind.md)
+* [2027-01-01： AI 2027](articles/IT_2027-01-01_AI 2027.md)
+* [2027-01-01： 2027年からエンジニアは不要になるので、ビジネスサイドに移](articles/IT_2027-01-01_2027年からエンジニアは不要になるので、ビジネスサイドに移.md)
 * [2026-12-31： 無料でGemini NotebookLM風のノート環境を好き](articles/IT_2026-12-31_無料でGemini NotebookLM風のノート環境を好き.md)
 * [2026-12-31： プログラマ廃業へのカウントダウン](articles/IT_2026-12-31_プログラマ廃業へのカウントダウン.md)
 * [2026-12-31： アマゾンの防犯カメラ「Ring」、本体を盗まれるもクラウドの](articles/IT_2026-12-31_アマゾンの防犯カメラ「Ring」、本体を盗まれるもクラウドの.md)
